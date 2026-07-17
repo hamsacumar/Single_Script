@@ -1,0 +1,26 @@
+2026-07-17 20:26:43,580 | INFO | ---- Application Started ----
+2026-07-17 20:26:43,580 | INFO | Reading CSV file
+2026-07-17 20:26:43,580 | ERROR | Reading CSV failed: [Errno 2] No such file or directory: 'sales-data.csv'
+2026-07-17 20:26:43,580 | ERROR | Application failed: [Errno 2] No such file or directory: 'sales-data.csv'
+2026-07-17 20:27:27,713 | INFO | ---- Application Started ----
+2026-07-17 20:27:27,713 | INFO | Reading CSV file
+2026-07-17 20:27:27,713 | ERROR | Reading CSV failed: [Errno 2] No such file or directory: 'sales-data.csv'
+2026-07-17 20:27:27,713 | ERROR | Application failed: [Errno 2] No such file or directory: 'sales-data.csv'
+2026-07-17 20:28:15,146 | INFO | ---- Application Started ----
+2026-07-17 20:28:15,146 | INFO | Reading CSV file
+2026-07-17 20:28:15,150 | INFO | 814 records loaded
+2026-07-17 20:28:15,150 | INFO | Average price/sqft: 145.67325278723857
+2026-07-17 20:28:15,150 | INFO | Filtering properties
+2026-07-17 20:28:15,150 | INFO | 470 properties matched
+2026-07-17 20:28:15,150 | INFO | Writing output CSV
+2026-07-17 20:28:15,153 | INFO | CSV generated successfully
+2026-07-17 20:28:15,153 | INFO | Completed in 0:00:00.006523
+2026-07-17 20:30:35,649 | INFO | ---- Application Started ----
+2026-07-17 20:30:35,649 | INFO | Reading CSV file
+2026-07-17 20:30:35,654 | INFO | 814 records loaded
+2026-07-17 20:30:35,655 | INFO | Average price/sqft: 145.67325278723857
+2026-07-17 20:30:35,655 | INFO | Filtering properties
+2026-07-17 20:30:35,655 | INFO | 470 properties matched
+2026-07-17 20:30:35,655 | INFO | Writing output CSV
+2026-07-17 20:30:35,658 | INFO | CSV generated successfully
+2026-07-17 20:30:35,659 | INFO | Completed in 0:00:00.009197
